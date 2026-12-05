@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>2026 W49 周度复盘大结案 | AlphaPilot</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { darkMode: 'class', theme: { extend: { colors: { surface: { 800:'#1e293b', 900:'#0f172a', 950:'#020617' } } } } };
+</script>
+<style>
+  body { -webkit-tap-highlight-color: transparent; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", sans-serif; }
+  .num { font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body class="bg-slate-50 dark:bg-surface-950 text-slate-800 dark:text-slate-100 min-h-screen pb-16 antialiased transition-colors duration-200">
+
+<header class="sticky top-0 z-50 backdrop-blur-md bg-white/90 dark:bg-surface-950/85 border-b border-slate-200 dark:border-white/10 px-4 py-3">
+  <div class="max-w-xl mx-auto flex items-center justify-between">
+    <a href="../index.html" class="text-xs font-semibold text-slate-500 dark:text-slate-300">← 量化总手册</a>
+    <div class="flex items-center space-x-2">
+      <button onclick="toggleTheme()" class="px-2 py-1 rounded-lg border border-slate-200 dark:border-white/10 text-[11px] text-slate-500 dark:text-slate-400">🌗 主题</button>
+      <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-rose-50 dark:bg-rose-500/10 text-rose-700 dark:text-rose-400 border border-rose-200 dark:border-rose-500/20">W49 周报</span>
+    </div>
+  </div>
+</header>
+
+<main class="max-w-xl mx-auto px-4 pt-5 space-y-4">
+
+  <div class="p-5 rounded-2xl bg-white dark:bg-surface-900 border border-slate-200/80 dark:border-white/10 shadow-sm">
+    <div class="flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400 mb-2">
+      <span>A股/基金 11-27 收盘 → 12-04 收盘 · 加密至 12-05 08:30</span>
+      <span class="font-mono bg-slate-100 dark:bg-surface-800 px-2 py-0.5 rounded">12-05 10:05 归档</span>
+    </div>
+    <h1 class="text-xl font-extrabold text-slate-900 dark:text-white mb-1.5 tracking-tight">第49周 持仓与市场情绪复盘大结案</h1>
+    <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">A股 + 场外基金(1,841.62 份) + 加密现货全口径。本周关键：11-30 放量 23,237 亿冲高 → 12-04 放量杀跌 460 涨 : 5,095 跌、跌停 142 家；BTC 单周 -24.65%。</p>
+  </div>
+
+  <div class="grid grid-cols-2 gap-3">
+    <div class="p-4 rounded-xl bg-white dark:bg-surface-900 border border-slate-200/80 dark:border-white/10 shadow-sm">
+      <div class="text-[11px] text-slate-500 dark:text-slate-400">全资产合计</div>
+      <div class="text-2xl font-extrabold text-slate-900 dark:text-white num mt-1">¥19,981</div>
+      <div class="text-[11px] text-rose-600 dark:text-rose-400 font-semibold mt-1">周 -1,532 元 (-7.12%)</div>
+    </div>
+    <div class="p-4 rounded-xl bg-white dark:bg-surface-900 border border-slate-200/80 dark:border-white/10 shadow-sm">
+      <div class="text-[11px] text-slate-500 dark:text-slate-400">A股权益（含回笼现金）</div>
+      <div class="text-2xl font-extrabold text-slate-900 dark:text-white num mt-1">¥12,420</div>
+      <div class="text-[11px] text-rose-600 dark:text-rose-400 font-semibold mt-1">周 -213 元 (-1.69%)</div>
+    </div>
+    <div class="p-4 rounded-xl bg-white dark:bg-surface-900 border border-slate-200/80 dark:border-white/10 shadow-sm">
+      <div class="text-[11px] text-slate-500 dark:text-slate-400">基金 008086</div>
+      <div class="text-2xl font-extrabold text-slate-900 dark:text-white num mt-1">¥3,565</div>
+      <div class="text-[11px] text-rose-600 dark:text-rose-400 font-semibold mt-1">净值 -1.54%（浮亏 -61 元）</div>
+    </div>
+    <div class="p-4 rounded-xl bg-white dark:bg-surface-900 border border-slate-200/80 dark:border-white/10 shadow-sm">
+      <div class="text-[11px] text-slate-500 dark:text-slate-400">加密现货</div>
+      <div class="text-2xl font-extrabold text-slate-900 dark:text-white num mt-1">599.56 U</div>
+      <div class="text-[11px] text-rose-600 dark:text-rose-400 font-semibold mt-1">周 -190.76 U (-24.14%)</div>
+    </div>
+  </div>
+
+  <div class="rounded-2xl overflow-hidden border border-slate-200/80 dark:border-white/10 shadow-sm bg-white dark:bg-surface-900">
+    <img src="2026-W49-chart.png" alt="W49 周报图表" class="w-full">
+  </div>
+
+  <!-- 一 -->
+  <section class="p-5 rounded-2xl bg-white dark:bg-surface-900 border border-slate-200/80 dark:border-white/10 shadow-sm space-y-3">
+    <h2 class="text-base font-extrabold text-slate-900 dark:text-white">一、总资产与盈亏走势</h2>
+    <div class="space-y-2 text-[13px] leading-relaxed">
+      <div class="flex justify-between border-b border-slate-100 dark:border-white/5 pb-2"><span class="text-slate-500 dark:text-slate-400">A股权益</span><span class="num font-semibold">¥12,633 → ¥12,420 <span class="text-rose-600 dark:text-rose-400">-1.69%</span></span></div>
+      <div class="flex justify-between border-b border-slate-100 dark:border-white/5 pb-2"><span class="text-slate-500 dark:text-slate-400">持仓市值 / 回笼现金</span><span class="num font-semibold">¥9,873→¥9,660 / ¥2,760</span></div>
+      <div class="flex justify-between border-b border-slate-100 dark:border-white/5 pb-2"><span class="text-slate-500 dark:text-slate-400">基金 008086（1.9660→1.9357）</span><span class="num font-semibold">¥3,621 → ¥3,565 <span class="text-rose-600 dark:text-rose-400">-1.54%</span></span></div>
+      <div class="flex justify-between border-b border-slate-100 dark:border-white/5 pb-2"><span class="text-slate-500 dark:text-slate-400">加密（790.32U→599.56U）</span><span class="num font-semibold">¥5,259 → ¥3,996 <span class="text-rose-600 dark:text-rose-400">-24.01%</span></span></div>
+      <div class="flex justify-between"><span class="text-slate-500 dark:text-slate-400">全资产</span><span class="num font-bold">¥21,512 → ¥19,981 <span class="text-rose-600 dark:text-rose-400">-¥1,532 (-7.12%)</span></span></div>
+    </div>
+    <div class="p-3 rounded-xl bg-slate-50 dark:bg-surface-800 text-[12px] leading-relaxed text-slate-600 dark:text-slate-300">
+      <b>回撤体检</b>：11-30 峰值 ¥22,017.51 → 12-05 谷底 ¥19,980.89，最大回撤 <b>-9.25%</b>；其中 A股+基金自身 <b>-4.76%</b>，其余 55% 回撤由加密贡献。<br>
+      <b>浮亏扩大</b>：A股 -3,897（-28.30%）→ <b>-4,110（-29.85%）</b>；基金 -5.6 → <b>-61.4（-1.69%）</b>；A股+基金合计 -3,903 → <b>-4,171（-¥268.8）</b>；加密浮亏 -420.51 U（-44.66%）。
+    </div>
+    <div class="text-[12px] text-slate-600 dark:text-slate-400 leading-relaxed">
+      <b>大盘</b>：上证 +0.34% / 深成 -1.04% / 创业板 -3.68% / 科创50 +1.10% —— <b>指数横盘，个股系统性杀跌</b>。<br>
+      <b>结构</b>：11-30 放量 23,237 亿（上证 +1.88% / 创业板 +4.02%）→ 12-01~03 缩量至 16,283 亿（地量）原地磨 → 12-04 放量 20,233 亿（+24%）杀跌：<b>460 涨 : 5,095 跌、中位数 -4.33%、跌停 142 家、跌超 5% 者 2,146 家</b>。周一的大阳是本周唯一增量，之后四天是存量派发。
+    </div>
+  </section>
+
+  <!-- 二 -->
+  <section class="p-5 rounded-2xl bg-white dark:bg-surface-900 border border-slate-200/80 dark:border-white/10 shadow-sm space-y-4">
+    <h2 class="text-base font-extrabold text-slate-900 dark:text-white">二、三大持仓 + 基金体检</h2>
+
+    <div class="rounded-xl border border-slate-200/80 dark:border-white/10 p-4 space-y-2">
+      <div class="flex items-center justify-between">
+        <div class="font-bold text-[15px]">圣元环保 300867 <span class="text-[11px] font-normal text-slate-500">500 股 @21.80</span></div>
+        <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-rose-50 dark:bg-rose-500/10 text-rose-700 dark:text-rose-400 border border-rose-200 dark:border-rose-500/20">🔴 破位清仓日</span>
+      </div>
+      <div class="text-[12px] text-slate-600 dark:text-slate-300 leading-relaxed">
+        周 <b class="text-rose-600 dark:text-rose-400">-0.63%</b>（14.19→14.10），区间 14.08~14.79（振幅 5.00%）；<b>周五 -4.15% 放量 +60% 收在当日最低</b>。浮亏 <b>-3,850 元 (-35.32%)</b>。<br>
+        均线：MA5 14.524 / MA10 14.144 / MA20 14.610 / MA60 15.911 —— <b>四条全在收盘 14.10 上方</b>。硬止损 14.90 失守 <b>-5.37%（第 13 个交易日）</b>，止盈 17.50 需 +24.1%。<br>
+        主力（新浪周 -1,429 万）：超大单全周仅 12-01 净买 +145 万，其余 4 日 ±0；12-04 大 -432 / 中 -653 / 小 -323 万 = <b>三档单边流出、盘口零承接</b>。<b>无人护盘的破位股，不是洗盘。</b>
+      </div>
+    </div>
+
+    <div class="rounded-xl border border-slate-200/80 dark:border-white/10 p-4 space-y-2">
+      <div class="flex items-center justify-between">
+        <div class="font-bold text-[15px]">国光电器 002045 <span class="text-[11px] font-normal text-slate-500">300 股 @9.567</span></div>
+        <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-rose-50 dark:bg-rose-500/10 text-rose-700 dark:text-rose-400 border border-rose-200 dark:border-rose-500/20">🔴 破位清仓日</span>
+      </div>
+      <div class="text-[12px] text-slate-600 dark:text-slate-300 leading-relaxed">
+        周 <b class="text-rose-600 dark:text-rose-400">-6.05%</b>（9.26→8.70），区间 8.70~9.73（振幅 11.12%）；<b>周五光脚阴线收全日最低</b>。浮亏 <b>-260 元 (-9.06%)</b>。<br>
+        均线：MA5 9.160 / MA10 9.027 / MA20 9.581 / MA60 9.106 —— <b>四条全在上方，空头排列</b>。防守 9.20 失守 -5.43%，止盈 11.30 需 +29.9%。<br>
+        主力（新浪周 -5,530 万）：超大单 -469 / -1,563 / +1,057 / +2,595 / <b>-768 万</b>（周净 +852 万）。12-03 试接 +2,595 万 → 12-04 回吐并把中单 -1,293 万/小单 -535 万全部带出 = <b>低位试接 3 天失败，四档全流出</b>。
+      </div>
+    </div>
+
+    <div class="rounded-xl border border-slate-200/80 dark:border-white/10 p-4 space-y-2">
+      <div class="flex items-center justify-between">
+        <div class="font-bold text-[15px]">歌尔股份 002241 <span class="text-[11px] font-normal text-slate-500">已清仓 20.47 · 观察池</span></div>
+        <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-slate-100 dark:bg-surface-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-white/10">👀 只看不做</span>
+      </div>
+      <div class="text-[12px] text-slate-600 dark:text-slate-300 leading-relaxed">
+        周 <b class="text-rose-600 dark:text-rose-400">-7.03%</b>（23.18→21.55），区间 21.29~24.10；12-02 单日 -7.75% 放量 210 万手 = 派发日。MA5 22.646 / MA10 22.436 / MA20 23.090 / MA60 22.684 <b>全线压制</b>。<br>
+        主力（新浪周 <b>-6.46 亿</b>）：超大单 +0.84 / +0.50 / <b>-6.82</b> / +1.40 / -1.36 亿，周净 -5.44 亿 → <b>11-24 起「吸筹→拉高→派发」一轮已走完</b>。<br>
+        卖飞成本收窄至 <b>+5.28%</b>（20.47 vs 21.55，W48 为 +13.24%）；若 600 股仍在场本周再亏 ¥978。<b>W48 的「站上 MA20 + 不破 MA10」在 12-01 触发，若执行已亏 -9.2% —— 均线双条件在派发股上是假信号。</b>
+      </div>
+    </div>
+
+    <div class="rounded-xl border border-slate-200/80 dark:border-white/10 p-4 space-y-2">
+      <div class="flex items-center justify-between">
+        <div class="font-bold text-[15px]">华夏5G通信ETF联接A 008086 <span class="text-[11px] font-normal text-slate-500">1,841.62 份 @1.9690</span></div>
+        <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-50 dark:bg-amber-500/10 text-amber-700 dark:text-amber-400 border border-amber-200 dark:border-amber-500/20">🟠 等回踩 · 剩 ¥1,000</span>
+      </div>
+      <div class="text-[12px] text-slate-600 dark:text-slate-300 leading-relaxed">
+        净值 1.9660 → <b>1.9357（周 -1.54%）</b>，市值 ¥3,565，浮亏 <b>-61.4 元 (-1.69%)</b>。日线 +5.68 / -2.41 / +1.97 / -0.77 / <b>-5.65%</b>。<br>
+        穿透 515050：0.657 → <b>0.658 (+0.15%)</b>，区间 0.658~0.720（振幅 9.44%），12-04 放量 9.25 亿（+81%）、换手 7.78% 收在最低 = <b>量增价跌派发</b>。
+        MA5 0.6924 压制 -5.0%、MA10 0.6515 / MA20 0.6443 在下方 +1.0% / +2.1%、MA60 0.8086 压制 -18.6%。<br>
+        <b>净值 -1.54% 与 ETF +0.15% 的缺口</b>：11-27 净值单日 +11.31% 高于 ETF +10.05%，NAV/ETF 比价 2.992 本周回归 2.942（-1.69%）—— 净值是申赎实数，不可用 ETF 替代。<br>
+        预算：剩 <b>¥1,000</b>。11-30 +8.22% 大阳未追、12-04 放量破位未抄，两次按住都对。
+      </div>
+    </div>
+  </section>
+
+  <!-- 三 -->
+  <section class="p-5 rounded-2xl bg-white dark:bg-surface-900 border border-slate-200/80 dark:border-white/10 shadow-sm space-y-3">
+    <h2 class="text-base font-extrabold text-slate-900 dark:text-white">三、交易纪律得失（量化机会成本）</h2>
+    <div class="space-y-2 text-[12px] leading-relaxed">
+      <div class="p-3 rounded-xl bg-emerald-50/70 dark:bg-emerald-500/5 border border-emerald-100 dark:border-emerald-500/15">
+        <b class="text-emerald-700 dark:text-emerald-400">✅ 做对</b>
+        <div class="mt-1 text-slate-700 dark:text-slate-300">① 基金 ¥1,000 没在 11-30 的 +8.22% 里追（若 0.711 追 500 元现亏 -¥37）；② 加密零杠杆零挂单，BTC -24.65% 无爆仓无插针误杀；③ 11-30 暴涨日没给两只破位股补一股；④ <b>12-04 破位当晚把预案从「等反抽」改成「周一开盘清仓」</b>——三周来第一次。</div>
+      </div>
+      <div class="p-3 rounded-xl bg-rose-50/70 dark:bg-rose-500/5 border border-rose-100 dark:border-rose-500/15">
+        <b class="text-rose-700 dark:text-rose-400">❌ 欠账</b>
+        <div class="mt-1 text-slate-700 dark:text-slate-300">① 圣元 14.90 失守第 13 日、清仓令<b>第 6 次未执行</b>，12-03 已收 14.71（距止损 1.3%）仍不走，12-04 单日 <b>-¥305</b>；② 国光 12-01 破 9.20 当日四档全流出 -4,877 万未减仓，拖到 8.70 全周 <b>-¥168</b>；③ 歌尔回补规则 12-01 被触发未执行，<b>结果侥幸正确但规则本身错</b>（若执行亏 -¥277）。</div>
+      </div>
+      <div class="p-3 rounded-xl bg-slate-50 dark:bg-surface-800 text-slate-700 dark:text-slate-300">
+        <b>结构性结论</b>：W47/W48 靠 11-27 涨停 1,367 家的普涨躲过，本周 12-04 <b>跌停 142 家、中位数 -4.33%</b>，幸存者偏差被一根阴线结算。若 11-27 收盘按「破位即清」执行，本周少亏 <b>¥213</b>；若 12-03 收盘执行，少亏 <b>¥446</b>。<b>本周唯一的阿尔法来自「不买」，全部亏损来自「不走」。</b>
+      </div>
+    </div>
+  </section>
+
+  <!-- 四 -->
+  <section class="p-5 rounded-2xl bg-white dark:bg-surface-900 border border-slate-200/80 dark:border-white/10 shadow-sm space-y-3">
+    <h2 class="text-base font-extrabold text-slate-900 dark:text-white">四、加密货币全周情绪扫描</h2>
+    <div class="space-y-2 text-[12px] leading-relaxed text-slate-600 dark:text-slate-300">
+      <div class="flex justify-between border-b border-slate-100 dark:border-white/5 pb-2"><span>F&G（11-28~12-05）</span><span class="num font-semibold text-rose-600 dark:text-rose-400">8 日均 11.5 · 峰 19 · 谷 6</span></div>
+      <div class="flex justify-between border-b border-slate-100 dark:border-white/5 pb-2"><span>BTC</span><span class="num font-semibold">$59,988.6 → $45,204.1 (-24.65%)<br><span class="text-[11px] text-slate-500">振幅 24.68% · 距 MA20 -23.82%</span></span></div>
+      <div class="flex justify-between border-b border-slate-100 dark:border-white/5 pb-2"><span>ETH / SOL</span><span class="num font-semibold">-14.88% / -19.08%<br><span class="text-[11px] text-slate-500">1,665.1→1,417.4 / 70.26→56.85</span></span></div>
+      <div class="flex justify-between"><span>BTC 多空账户比</span><span class="num font-semibold">2.98 → 2.69（峰 3.85 / 谷 2.46）</span></div>
+    </div>
+    <div class="p-3 rounded-xl bg-rose-50/70 dark:bg-rose-500/5 border border-rose-100 dark:border-rose-500/15 text-[12px] leading-relaxed text-slate-700 dark:text-slate-300">
+      <b>「情绪冰点 + 价格横盘」的筑底逻辑本周作废</b>：前两周 F&G 在 10~13 横盘、币价 59~61k 横盘，是筑底特征；本周前五天仍横盘（59,988 / 59,213 / 60,009 / 59,332 / 59,746 / 59,221），<b>最后 48 小时垂直下坠至 53,313 → 45,204</b>，F&G 从 13 砸到 6。多空比 12-04 峰值 <b>3.85</b>（多头极度拥挤）出现在暴跌前一日，随后两天强平踩踏至 2.69 = 标准「多头拥挤 → 强平」序列。<br>
+      <b>现货</b>：790.32 → <b>599.56 U（-24.14%）</b>，12-04 单日 <b>-100.46 U (-14.35%)</b> 为本周最大单日损失。持仓 BTC $144.19（-46.67%）/ ETH $226.01（-19.79%）/ SOL $150.71（<b>-61.29%</b>）。<b>无杠杆、无挂单、无爆仓，浮亏 -420.51 U 全部是账面回撤。</b>
+    </div>
+  </section>
+
+  <!-- 五 -->
+  <section class="p-5 rounded-2xl bg-white dark:bg-surface-900 border border-slate-200/80 dark:border-white/10 shadow-sm space-y-3">
+    <h2 class="text-base font-extrabold text-slate-900 dark:text-white">五、下周（12-07 周一 起）作战计划</h2>
+    <ol class="list-decimal list-inside space-y-2.5 text-[12px] leading-relaxed text-slate-700 dark:text-slate-300">
+      <li><b>圣元 500 股 — 开盘市价清仓</b>：不设价格条件、不等 14.90（需 +5.7%）、不看盘口，回笼约 ¥7,050。清仓后<b>严禁回购</b>，除非放量站回 MA60 15.911 且超大单连续 3 日净流入 >300 万。</li>
+      <li><b>国光 300 股 — 开盘市价清仓</b>：高开 8.8 以上走、平开低开同样走，回笼约 ¥2,610；<b>严禁补仓摊薄</b>。</li>
+      <li><b>基金 008086（剩 ¥1,000）三档互斥</b>：① 缩量（≤6 亿）回踩 0.644~0.650 留长下影不破 → 500 元；② 放量破 0.644 且收 &lt;0.638 → 整笔观望等 0.618；③ 放量站回 MA5 0.6924 且成交额 &gt;8 亿次日不破 → 右侧 500 元。加速大阴无下影一律不动。</li>
+      <li><b>加密 599.56 U — 不动</b>：不挂左侧止损单、不预挂限价止盈。SOL $56.85 距成本 $146.85 差 +158%，反弹到成本区才评估减仓；跌破 $50 也不割。加仓条件：<b>F&G &gt; 25 且 BTC 站回 MA20 59,348</b>，当前 -23.8%，远未到。</li>
+      <li><b>歌尔观察池 — 只看不做</b>：跌破 MA5/MA10/MA20 三线、近 5 日主力 -6.46 亿。重新评估升级为「放量收复 MA10 22.436 <b>且</b> 超大单连续 2 日净流入 &gt;5,000 万」，缺一不做。</li>
+      <li><b>总仓位</b>：清仓后 A股全现金约 <b>¥12,420</b> + 基金预留 ¥1,000。开新仓门槛：<b>跌停 ≤30 家 且 个股中位数连续 2 日为正</b>（周五跌停 142、中位数 -4.33%，远未达标）。</li>
+    </ol>
+  </section>
+
+  <div class="pt-2 pb-8 text-center text-[11px] text-slate-400 dark:text-slate-500 leading-relaxed">
+    数据源：Tencent 日K/指数/成交额 · Sina MoneyFlow 四档 &amp; 5,581 只全量涨跌家数 · EastMoney 基金净值 · OKX · alternative.me F&amp;G<br>
+    生成于 2026-12-05 10:05 CST · AlphaPilot
+  </div>
+
+</main>
+
+<script>
+function toggleTheme(){ document.documentElement.classList.toggle('dark'); localStorage.setItem('theme', document.documentElement.classList.contains('dark')?'dark':'light'); }
+if(localStorage.getItem('theme')==='dark') document.documentElement.classList.add('dark');
+</script>
+</body>
+</html>
