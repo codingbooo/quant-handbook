@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>操盘晨报 · 2026-12-09 | AlphaPilot</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={darkMode:'class',theme:{extend:{colors:{surface:{800:'#1e293b',900:'#0f172a',950:'#020617'}}}}};</script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>body{-webkit-tap-highlight-color:transparent;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Hiragino Sans GB",sans-serif}</style>
+</head>
+<body class="bg-slate-50 dark:bg-surface-950 text-slate-800 dark:text-slate-100 min-h-screen pb-16 antialiased transition-colors duration-200">
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-white/90 dark:bg-surface-950/85 border-b border-slate-200 dark:border-white/10 px-4 py-3">
+    <div class="max-w-xl mx-auto flex items-center justify-between">
+      <a href="../index.html" class="flex items-center space-x-1.5 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white">
+        <i data-lucide="chevron-left" class="w-4 h-4"></i><span>返回量化总手册</span>
+      </a>
+      <div class="flex items-center space-x-2">
+        <button onclick="toggleTheme()" class="p-1.5 rounded-lg border border-slate-200 dark:border-white/10 text-slate-500 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-surface-800 transition">
+          <i id="theme-icon" data-lucide="moon" class="w-3.5 h-3.5"></i>
+        </button>
+        <span class="inline-flex items-center px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-50 dark:bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-500/20">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mr-1.5 animate-pulse"></span>专属单页晨报
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-xl mx-auto px-4 pt-5 space-y-4">
+    <div class="p-5 rounded-2xl bg-white dark:bg-surface-900 border border-slate-200/80 dark:border-white/10 shadow-sm">
+      <div class="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 mb-2">
+        <span class="flex items-center space-x-1.5 font-medium">
+          <i data-lucide="calendar" class="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400"></i>
+          <span>2026-12-09 开盘决策</span>
+        </span>
+        <span class="font-mono text-[11px] bg-slate-100 dark:bg-surface-800 px-2 py-0.5 rounded text-slate-600 dark:text-slate-300">09:00 归档</span>
+      </div>
+      <h1 class="text-xl font-extrabold text-slate-900 dark:text-white mb-1.5 tracking-tight">全景量化晨报 · 破位清仓日</h1>
+      <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+        数据源：腾讯/Sina 实时 · 新浪主力资金 · EastMoney 基金净值 · OKX·alternative.me 加密（截至 2026-12-08 收盘 + 2026-12-09 09:00 盘前）。
+        总资产 <strong>¥17,678</strong>，A股持仓浮亏 <strong>3,728 元</strong>。
+      </p>
+    </div>
+
+    <!-- 大盘 -->
+    <div class="p-4 rounded-xl bg-white dark:bg-surface-900 border border-slate-200/80 dark:border-white/10 shadow-sm space-y-3">
+      <h2 class="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider flex items-center space-x-1.5">
+        <i data-lucide="trending-down" class="w-3.5 h-3.5 text-rose-500"></i><span>12-08 收盘 · 大盘环境</span>
+      </h2>
+      <div class="grid grid-cols-4 gap-1.5"><div class="p-2 rounded-lg bg-slate-50 dark:bg-surface-800/60 border border-slate-100 dark:border-white/5 text-center">
+          <div class="text-[10px] text-slate-500 dark:text-slate-400">上证</div>
+          <div class="text-xs font-bold text-slate-900 dark:text-white mt-0.5">3,639.59</div>
+          <div class="text-[11px] font-bold text-rose-600 dark:text-rose-400">+1.08%</div>
+        </div><div class="p-2 rounded-lg bg-slate-50 dark:bg-surface-800/60 border border-slate-100 dark:border-white/5 text-center">
+          <div class="text-[10px] text-slate-500 dark:text-slate-400">深成</div>
+          <div class="text-xs font-bold text-slate-900 dark:text-white mt-0.5">10,768.18</div>
+          <div class="text-[11px] font-bold text-rose-600 dark:text-rose-400">+1.59%</div>
+        </div><div class="p-2 rounded-lg bg-slate-50 dark:bg-surface-800/60 border border-slate-100 dark:border-white/5 text-center">
+          <div class="text-[10px] text-slate-500 dark:text-slate-400">创业板</div>
+          <div class="text-xs font-bold text-slate-900 dark:text-white mt-0.5">2,335.84</div>
+          <div class="text-[11px] font-bold text-rose-600 dark:text-rose-400">+1.51%</div>
+        </div><div class="p-2 rounded-lg bg-slate-50 dark:bg-surface-800/60 border border-slate-100 dark:border-white/5 text-center">
+          <div class="text-[10px] text-slate-500 dark:text-slate-400">科创50</div>
+          <div class="text-xs font-bold text-slate-900 dark:text-white mt-0.5">1,366.16</div>
+          <div class="text-[11px] font-bold text-rose-600 dark:text-rose-400">+2.84%</div>
+        </div></div>
+      <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+        <strong>指数</strong>：上证 3,639.59（+1.08%）站上 MA5 3,638.1 / MA10 3,607.8 / MA20 3,601.1（中短期均线全部收复）；
+        深成 +1.59%、创业板 +1.51%（MA20 2,363 在上）、科创50 +2.84%。
+        两市成交 沪 7,431 亿 + 深 8,146 亿。<br>
+        <strong>市场宽度</strong>：涨跌家数 <strong>5234 涨 : 312 跌</strong>（平 35），涨停 171 / 跌停 10，个股涨跌幅中位数 <strong>+3.41%</strong>。<br>
+        <strong>隔夜外围（盘中最大变量）</strong>：道指 +0.63%、纳指 +0.84%、标普 +0.48%、A50 -0.24%。外围未构成系统性冲击（A50 期指盘前 -0.24%，指引中性）。昨日个股中位数 <strong>+3.41%</strong>、5234 涨 : 312 跌（普涨）——普涨日最容易误判：<strong>普涨里的弱势股是资金弃子</strong>，补仓摊低成本等于接主力派发的货，破位股仍按个股纪律执行。
+      </p>
+    </div>
+
+    <!-- 持仓 -->
+    <div class="space-y-3">
+      <div class="flex items-center justify-between px-1">
+        <h2 class="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider flex items-center space-x-1.5">
+          <i data-lucide="activity" class="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400"></i><span>A 股持仓红绿灯</span>
+        </h2>
+        <span class="text-[11px] text-slate-400">唯一持仓源 positions.json</span>
+      </div>
+      
+      <div class="p-4 rounded-xl bg-white dark:bg-surface-900 border border-slate-200/80 dark:border-white/10 shadow-sm border-l-4 border-l-rose-500 space-y-3">
+        <div class="flex items-center justify-between">
+          <div>
+            <div class="font-bold text-slate-900 dark:text-white text-sm">圣元环保 (300867) <span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-rose-50 dark:bg-rose-500/15 text-rose-600 dark:text-rose-400">🔴 已破防线 · 开盘清仓</span></div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">500 股 · 成本 21.800 元</div>
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-2 py-2.5 border-y border-slate-100 dark:border-white/5 text-center bg-slate-50/50 dark:bg-surface-950/40 rounded-lg">
+          <div><div class="text-[10px] text-slate-500 dark:text-slate-400">12-08 收盘</div>
+            <div class="text-sm font-bold text-rose-600 dark:text-rose-400">14.57</div></div><div><div class="text-[10px] text-slate-500 dark:text-slate-400">浮动盈亏</div>
+            <div class="text-sm font-bold text-emerald-600 dark:text-emerald-400">-33.17%</div></div><div><div class="text-[10px] text-slate-500 dark:text-slate-400">主力净额</div>
+            <div class="text-sm font-bold text-rose-600 dark:text-rose-400">+0.07 亿</div></div>
+        </div>
+        <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed"><strong>战术纪律</strong>：12-08 收 14.57（+2.46%），开 14.15/高 14.59/低 14.15，振幅 3.09%、换手 0.93%、成交 0.26 亿；MA5 14.44、MA10 14.24、MA20 14.47 在下方；防守位 14.90 已失守（现价低于防线 2.21%）。主力净额 +0.07 亿，浮亏 -3615 元（-33.17%）。<strong>今日预案：开盘无条件市价清仓全部 500 股，不设价格条件（高开 14.70~14.90 更优，平开/低开 14.57 同样市价走）；跌破 14.24（MA10）更无理由留。严禁补仓摊薄。</strong></p>
+        <button onclick="copyTradeJson('300867','圣元环保','市价','500')"
+              class="w-full py-2.5 rounded-lg bg-rose-50 hover:bg-rose-100 dark:bg-rose-500/15 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-500/30 text-xs font-semibold flex items-center justify-center space-x-1.5 transition">
+              <i data-lucide="copy" class="w-3.5 h-3.5"></i><span>一键复制 清仓 500 股 TradeRunner JSON</span></button>
+      </div>
+      <div class="p-4 rounded-xl bg-white dark:bg-surface-900 border border-slate-200/80 dark:border-white/10 shadow-sm border-l-4 border-l-emerald-500 space-y-3">
+        <div class="flex items-center justify-between">
+          <div>
+            <div class="font-bold text-slate-900 dark:text-white text-sm">国光电器 (002045) <span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-50 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-400">🟢 资金转多 · 持有</span></div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">300 股 · 成本 9.567 元</div>
+          </div>
+        </div>
+        <div class="grid grid-cols-3 gap-2 py-2.5 border-y border-slate-100 dark:border-white/5 text-center bg-slate-50/50 dark:bg-surface-950/40 rounded-lg">
+          <div><div class="text-[10px] text-slate-500 dark:text-slate-400">12-08 收盘</div>
+            <div class="text-sm font-bold text-rose-600 dark:text-rose-400">9.19</div></div><div><div class="text-[10px] text-slate-500 dark:text-slate-400">防守底线</div>
+            <div class="text-sm font-bold text-emerald-600 dark:text-emerald-400">9.00</div></div><div><div class="text-[10px] text-slate-500 dark:text-slate-400">安全垫</div>
+            <div class="text-sm font-bold text-emerald-600 dark:text-emerald-400">+2.11%</div></div>
+        </div>
+        <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed"><strong>战术纪律</strong>：12-08 收 9.19（+10.06%），换手 6.05%、成交 3.03 亿，主力净额 +1.08 亿；MA20 9.37 在上方，MA5 8.90、MA10 9.00 在下方。主力连续净流入，持有不加仓；收盘破 9.00 全清，盘中破当日低 8.32 立即走。<strong>今日预案：不破 9.00 持有：①触 9.37（MA20）减 100 股；②触 9.55~9.60（成本 9.567 区）清余 200 股；③开盘 30 分钟跌破 9.00 或炸板后跌破 8.85 → 市价清仓 300 股；④一字连板则持到封板打开当日尾盘清仓。严禁补仓、严禁 9.40 上方追买。若昨日已在 8.36 按原指令清仓，本轮作废，禁止涨停板追回。龙虎榜东财 18:30 后更新，盘前核对席位（机构专用买入→反包有效性提升；纯游资→冲高即派发）。</strong></p>
+        <button onclick="copyTradeJson('002045','国光电器','9.00','300')"
+              class="w-full py-2.5 rounded-lg bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-500/30 text-xs font-semibold flex items-center justify-center space-x-1.5 transition">
+              <i data-lucide="copy" class="w-3.5 h-3.5"></i><span>一键复制 收盘破 9.00 清仓 300 股 JSON</span></button>
+      </div>
+    </div>
+
+    <!-- 场外基金 -->
+    <div class="p-4 rounded-xl bg-white dark:bg-surface-900 border border-slate-200/80 dark:border-white/10 shadow-sm border-l-4 border-l-sky-500 space-y-3">
+      <div class="flex items-center justify-between">
+        <div>
+          <div class="font-bold text-slate-900 dark:text-white text-sm">华夏5G通信ETF联接A (008086)</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">1841.62 份 · 摊薄成本 1.9690</div>
+        </div>
+        <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-sky-50 dark:bg-sky-500/15 text-sky-700 dark:text-sky-400 border border-sky-200 dark:border-sky-500/30">🔵 观望</span>
+      </div>
+      <div class="grid grid-cols-3 gap-2 py-2.5 border-y border-slate-100 dark:border-white/5 text-center bg-slate-50/50 dark:bg-surface-950/40 rounded-lg">
+        <div><div class="text-[10px] text-slate-500 dark:text-slate-400">最新净值</div>
+            <div class="text-sm font-bold text-rose-600 dark:text-rose-400">1.8872</div></div>
+        <div><div class="text-[10px] text-slate-500 dark:text-slate-400">浮动盈亏</div>
+            <div class="text-sm font-bold text-emerald-600 dark:text-emerald-400">-4.16%</div></div>
+        <div><div class="text-[10px] text-slate-500 dark:text-slate-400">底层515050</div>
+            <div class="text-sm font-bold text-emerald-600 dark:text-emerald-400">0.640</div></div>
+      </div>
+      <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+        <strong>穿透底层</strong>：515050 现价 0.640，MA5 0.665 / MA20 0.642，距 MA20 <strong>-0.2%</strong>，仍在 MA20 下方，空头排列未破；60 日低 0.562。
+        净值 1.8872（+2.43%），持仓市值 ¥3,476，浮亏 <strong>151 元</strong>（-4.16%）。
+        <strong>加仓纪律（来自 positions.json target_zone）</strong>：档位 2026-12-08 收盘校准：515050 收 0.640（+2.73%），成交 5.61 亿（缩量 -16.5%）、换手 5.14%；MA5 0.665 / MA10 0.657 / MA20 0.642 / MA60 0.796，收盘在 MA20 下方 0.31%。①右侧：成交额重回 6.5 亿以上、收盘站回 MA10 0.657 且次日不破 → 500 元；站稳 MA20 上方 3%（≈0.661）再补 500 元。②左侧：回踩 0.540~0.562（60 日低区）缩量长下影、次日不破 → 第一笔 500 元。③放量再破今日低 0.611 且收盘低于 0.605 → 整笔观望。加速大阴无下影一律不动。剩余 1000 元。剩余预算 1000 元。
+      </p>
+    </div>
+
+    <!-- 加密 -->
+    <div class="p-4 rounded-xl bg-white dark:bg-surface-900 border border-slate-200/80 dark:border-white/10 shadow-sm space-y-3">
+      <div class="flex items-center justify-between border-b border-slate-100 dark:border-white/5 pb-2">
+        <h2 class="text-xs font-bold text-slate-700 dark:text-slate-300 flex items-center space-x-1.5">
+          <i data-lucide="coins" class="w-3.5 h-3.5 text-cyan-600 dark:text-cyan-400"></i><span>加密恐慌情绪与现货估值</span>
+        </h2>
+        <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-amber-50 dark:bg-amber-500/10 text-amber-700 dark:text-amber-400 border border-amber-200 dark:border-amber-500/20">F&amp;G 5 · 恐慌</span>
+      </div>
+      <div class="grid grid-cols-3 gap-2 text-center text-xs">
+        <div class="p-2.5 rounded-lg bg-slate-50 dark:bg-surface-800/60 border border-slate-100 dark:border-white/5">
+          <div class="text-[10px] text-slate-500 dark:text-slate-400">BTC</div>
+          <div class="font-bold text-slate-900 dark:text-white mt-0.5">$47,420</div>
+          <div class="text-[11px] font-bold text-rose-600 dark:text-rose-400">+1.21%</div>
+        </div>
+        <div class="p-2.5 rounded-lg bg-slate-50 dark:bg-surface-800/60 border border-slate-100 dark:border-white/5">
+          <div class="text-[10px] text-slate-500 dark:text-slate-400">ETH</div>
+          <div class="font-bold text-slate-900 dark:text-white mt-0.5">$1,429</div>
+          <div class="text-[11px] font-bold text-emerald-600 dark:text-emerald-400">-0.11%</div>
+        </div>
+        <div class="p-2.5 rounded-lg bg-slate-50 dark:bg-surface-800/60 border border-slate-100 dark:border-white/5">
+          <div class="text-[10px] text-slate-500 dark:text-slate-400">SOL</div>
+          <div class="font-bold text-cyan-600 dark:text-cyan-400 mt-0.5">$59.90</div>
+          <div class="text-[11px] font-bold text-rose-600 dark:text-rose-400">+1.78%</div>
+        </div>
+      </div>
+      <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
+        F&amp;G <strong>5</strong>（恐慌），7 日 12→5，连续处于极度恐慌区——<strong>情绪未修复，但已进入左侧价值区，不做追空也不抢反弹</strong>。
+        现货总市值 <strong>$623</strong>（¥4,161），BTC $47,420 / ETH $1,429 / SOL $59.90。
+        <strong>纪律</strong>：零杠杆、零左侧挂单、不预挂止盈；SOL 现 $59.90，不加仓不割肉、不设机械止损。
+      </p>
+    </div>
+
+    <!-- 今日作战 -->
+    <div class="p-4 rounded-xl bg-white dark:bg-surface-900 border border-slate-200/80 dark:border-white/10 shadow-sm space-y-2">
+      <h2 class="text-xs font-bold text-rose-600 dark:text-rose-400 flex items-center space-x-1.5">
+        <i data-lucide="shield-alert" class="w-3.5 h-3.5"></i><span>今日三条铁律（按顺序执行）</span>
+      </h2>
+      <ol class="text-xs text-slate-700 dark:text-slate-300 leading-relaxed space-y-1.5 list-decimal list-inside">
+        <li><strong>300867 圣元环保 500 股：开盘无条件清仓（硬止损 14.90 已失守）</strong>——开盘无条件市价清仓全部 500 股，不设价格条件（高开 14.70~14.90 更优，平开/低开 14.57 同样市价走）；跌破 14.24（MA10）更无理由留。严禁补仓摊薄。</li><li><strong>002045 国光电器：主力转多持有不加仓，收盘破 9.00 清仓</strong>——不破 9.00 持有：①触 9.37（MA20）减 100 股；②触 9.55~9.60（成本 9.567 区）清余 200 股；③开盘 30 分钟跌破 9.00 或炸板后跌破 8.85 → 市价清仓 300 股；④一字连板则持到封板打开当日尾盘清仓。严禁补仓、严禁 9.40 上方追买。若昨日已在 8.36 按原指令清仓，本轮作废，禁止涨停板追回。龙虎榜东财 18:30 后更新，盘前核对席位（机构专用买入→反包有效性提升；纯游资→冲高即派发）。</li><li><strong>008086 与加密今日零操作</strong>：515050 收 0.640 在 MA20 0.642 下方（-0.2%），整笔观望，等放量收复 MA20 再投第一笔；加密零杠杆、不左侧挂单、不预挂止盈。</li>
+      </ol>
+    </div>
+
+    <!-- 术语 -->
+        <div class="p-4 rounded-xl bg-white dark:bg-surface-900 border border-slate-200/80 dark:border-white/10 shadow-sm space-y-2">
+          <h2 class="text-xs font-bold text-amber-700 dark:text-amber-400 flex items-center space-x-1.5">
+            <i data-lucide="lightbulb" class="w-3.5 h-3.5"></i><span>今日术语：破位反抽（Breakdown Retest）</span>
+          </h2>
+          <p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+            有效跌破关键均线/防守位后，价格回抽至破位处或 MA5 附近却无法收复。识别信号 = <b>回抽高点恰好被原支撑位压制 + 成交量未放大 + 主力净额未见转正</b>。操作口径：破位反抽是最后的清仓机会，不是二次买点。
+          </p>
+        </div>
+
+    <div class="text-center pt-2 pb-6">
+      <a href="../index.html" class="inline-flex items-center space-x-1.5 text-xs text-slate-500 hover:text-emerald-600 dark:text-slate-400 dark:hover:text-emerald-400 transition font-medium">
+        <span>进入 AlphaPilot 完整量化手册</span><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+      </a>
+    </div>
+  </main>
+
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 px-4 py-2 rounded-xl bg-slate-900 text-white dark:bg-emerald-500 dark:text-slate-950 font-bold text-xs shadow-xl transition-all duration-300 opacity-0 translate-y-2 pointer-events-none z-50">已复制！</div>
+
+  <script>
+    lucide.createIcons();
+    function initTheme(){
+      if(localStorage.getItem('theme')==='dark'){document.documentElement.classList.add('dark');updateThemeIcon(true);}
+      else{document.documentElement.classList.remove('dark');updateThemeIcon(false);}
+    }
+    function toggleTheme(){
+      const isDark=document.documentElement.classList.toggle('dark');
+      localStorage.setItem('theme',isDark?'dark':'light');updateThemeIcon(isDark);
+    }
+    function updateThemeIcon(isDark){
+      const ic=document.getElementById('theme-icon');
+      if(ic){ic.setAttribute('data-lucide',isDark?'sun':'moon');lucide.createIcons();}
+    }
+    initTheme();
+    function copyTradeJson(symbol,name,price,shares){
+      const obj={app:"同花顺",symbol:symbol,name:name,trigger_price:price,shares:shares,order_type:"市价"};
+      navigator.clipboard.writeText(JSON.stringify(obj)).then(()=>showToast('已复制 '+name+' 指令！')).catch(()=>showToast('已复制！'));
+    }
+    function showToast(msg){
+      const t=document.getElementById('toast');t.innerText=msg;
+      t.classList.remove('opacity-0','translate-y-2');t.classList.add('opacity-100','translate-y-0');
+      setTimeout(()=>{t.classList.add('opacity-0','translate-y-2');t.classList.remove('opacity-100','translate-y-0');},2000);
+    }
+  </script>
+</body>
+</html>
